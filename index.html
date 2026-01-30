@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Valentin Gustina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Importing fonts to match the design: Gothic, Typewriter, Script, Serif -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Special+Elite&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SLIDE 1: ENVELOPE (INTRO) -->
+    <section id="slide-1" class="slide active-slide">
+        <div class="envelope-container">
+            <div class="envelope-wrapper" id="open-envelope-btn">
+                <div class="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-pocket"></div>
+                    <div class="letter">
+                        <p class="typewriter-text">Te tengo una<br>sorpresa.</p>
+                        <p class="typewriter-text small">Para descubrirla<br>da click sobre el<br>corazon</p>
+                    </div>
+                    <div class="heart-seal">❤</div>
+                </div>
+                <div class="envelope-labels">
+                    <div class="label-left">
+                        <span>De</span> <span class="handwritten-name">Gustavo</span>
+                    </div>
+                    <div class="label-right">
+                        <span>Para:</span> <span class="handwritten-name">Martina</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Background floating petals handled by CSS/JS or just simple CSS animation -->
+        <div class="floating-bg"></div>
+    </section>
+
+    <!-- CONTAINER FOR PAPER PAGES (Slides 2, 3, 4) -->
+    <div class="paper-container">
+
+        <!-- SLIDE 2: NEWSPAPER COVER -->
+        <section id="slide-2" class="slide">
+            <div class="newspaper-header">
+                <h1 class="gothic-title">Feliz San Valentin</h1>
+                <div class="bottom-meta">
+                    <span>14 DE FEBRERO DEL 2026</span>
+                    <span>TE AMO MUCHO</span>
+                    <span>JUNTOS POR SIEMPRE</span>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="cupid-decoration left"></div>
+                <div class="cupid-decoration right"></div>
+
+                <h2 class="script-headline">
+                    <span class="small-serif">¿Quieres </span> ser mi<br>
+                    <span class="big-script"> San Valentin?</span>
+                </h2>
+
+                <div class="distribution-info">
+                    <p>PARA MI TESORO HERMOSA</p>
+                    <p class="target-name">Martinita</p>
+                </div>
+
+                <div class="editorial-layout">
+                    <div class="col-text">
+                        <p class="article-body">
+                            Desde que te conoci te has vuelto la persona más importante para mi y me encanta compartir
+                            momentos a tu lado,
+                            haces cada dia mas especial y no me imagino un futuro sin ti. Me encantaria seguir
+                            acumulando momentos a tu lado y seguir construyendo nuestra historia de amor.
+                            Eres una persona increible, inteligente, graciosa a veces JAJAJA, hermosa y mucho mas. Te
+                            amo muchisimo mi tesoro hermoso.
+
+                        </p>
+                    </div>
+                    <div class="col-images">
+                        <div class="polaroid">
+                            <!-- Placeholder for user image -->
+                            <img src="foto2.jpeg" class="polaroid-img" alt="Foto">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-btn next-btn" onclick="nextSlide(3)">PAG. SIGUIENTE</button>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: 5 REASONS -->
+        <section id="slide-3" class="slide">
+            <!-- No top spacing -->
+
+            <h2 class="reasons-title" style="margin-top: 0;">
+                <span class="number-big">05</span> Razones <br>
+                por las que eres <br>
+                <span class="script-subtitle">Mi elección Perfecta</span>
+            </h2>
+
+            <!-- Grid Layout 2x3 -->
+            <div class="reasons-grid">
+                <!-- Row 1 -->
+                <div class="grid-cell text-cell">
+                    <span class="cell-number">1</span>
+                    <p>Tienes la sonrisa más hermosa en el mundo.</p>
+                </div>
+                <div class="grid-cell heart-cell">
+                    <div class="big-heart">❤</div>
+                </div>
+                <div class="grid-cell text-cell">
+                    <span class="cell-number">3</span>
+                    <p>Haces de mis dias algo mucho más lindo.</p>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="grid-cell heart-cell">
+                    <div class="big-heart">❤</div>
+                </div>
+                <div class="grid-cell text-cell">
+                    <span class="cell-number">2</span>
+                    <p>Haces que mi corazón lata más rápido cada vez que te veo y pienso</p>
+                </div>
+                <div class="grid-cell heart-cell">
+                    <div class="big-heart">❤</div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="grid-cell text-cell">
+                    <span class="cell-number">4</span>
+                    <p>Eres mi persona favorita para compartir momentos.</p>
+                </div>
+                <div class="grid-cell heart-cell">
+                    <div class="big-heart">❤</div>
+                </div>
+                <div class="grid-cell text-cell">
+                    <span class="cell-number">5</span>
+                    <p>No imagino a nadie más a mi lado en este San Valentín</p>
+                </div>
+                <div class="grid-cell heart-cell">
+                    <div class="big-heart">❤</div>
+                </div>
+            </div>
+
+
+
+            <div class="nav-buttons">
+                <button class="nav-btn prev-btn" onclick="nextSlide(2)">PAG. ANTERIOR</button>
+                <button class="nav-btn next-btn" onclick="nextSlide(4)">PAG. SIGUIENTE</button>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: THE QUESTION -->
+        <section id="slide-4" class="slide">
+            <!-- Reduced top spacing by removing redundant header -->
+            <div style="height: 20px;"></div>
+
+            <div class="proposal-content">
+                <h2 class="section-title-serif">La gran pregunta</h2>
+
+                <p class="intro-text">
+                    Despues de todo lo que hemos vivido y todo lo que hemos compartido
+                </p>
+
+                <p class="intro-text">con todo el amor del mundo te pregunto</p>
+
+                <h1 class="proposal-question">
+                    <span class="serif-part">Quieres ser mi</span><br>
+                    <span class="script-part">San Valentín?</span>
+                </h1>
+
+                <p class="choose-res">Elige tu respuesta:</p>
+
+                <div class="proposal-actions">
+                    <button class="proposal-btn" onclick="celebrate()">OBVIO, LO ESTABA ESPERANDO</button>
+                    <button class="proposal-btn" onclick="celebrate()">SI! POR SUPUESTOOO</button>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <!-- Optional back button if they want to re-read -->
+                <button class="nav-btn prev-btn" onclick="nextSlide(3)">PAG. ANTERIOR</button>
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- CONFIRMATION OVERLAY (Hidden by default) -->
+    <div id="confirmation-overlay" class="hidden">
+        <img src="confirmation.png" alt="Confirmado" class="confirmation-img">
+    </div>
+
+</body>
+
+</html>
